@@ -5,3 +5,4 @@
 - [Building](Building)
 - [Installation](Installation)
 - [Hardware](Hardware)
+- [Aftermath](Aftermath)
