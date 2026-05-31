@@ -1,0 +1,1 @@
+To install you first have to enable adb debugging in developer options: 
