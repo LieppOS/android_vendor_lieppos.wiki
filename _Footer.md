@@ -1,1 +1,1 @@
-**Next:** [Installation](Installation)
+LieppOS wiki
