@@ -84,4 +84,5 @@ This wipes data again btw.
 
 ---
 
-**Next:** [Installation](Installation)
+**If you want to build ROM:** [Building](Building)
+**If you want to download ROM:** [Installation](Installation)
