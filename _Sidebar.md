@@ -4,5 +4,8 @@
 - [Unlocking the bootloader](Unlocking-the-bootloader)
 - [Building](Building)
 - [Installation](Installation)
-- [Hardware](Hardware)
+- [Rooting](Rooting)
 - [Aftermath](Aftermath)
+
+### For future projekcts
+- [Hardware](Hardware)
