@@ -2,7 +2,7 @@
 
 - [Home](Home)
 - [Feature list](Feature-list)
-- [Hardware](Hardware)
+- [Unlocking the bootloader](Unlocking-the-bootloader)
 - [Building](Building)
 - [Installation](Installation)
-- [Unlocking the bootloader](Unlocking-the-bootloader)
+- [Hardware](Hardware)
