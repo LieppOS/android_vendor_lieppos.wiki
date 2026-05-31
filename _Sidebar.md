@@ -1,5 +1,4 @@
 ### LieppOS
-
 - [Home](Home)
 - [Feature list](Feature-list)
 - [Unlocking the bootloader](Unlocking-the-bootloader)
