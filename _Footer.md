@@ -1,7 +1,7 @@
 # Unlocking the Bootloader
 # UNLOCKING THE BOOTLOADER MEANS THAT IT WILL **WIPE ALL YOUR DATA**. BACKUP FIRST!
 
-## Prerequisites
+
 ## Installing platform-tools (adb + fastboot)
 
 ### Linux
@@ -70,9 +70,11 @@ Expected: `unlocked: yes`
 fastboot reboot
 ```
 
+If **OEM unlocking** is greyed out: connect to Wi-Fi or reboot once.
+
 ## Re-locking (optional)
 
-If you changed your mind and want to sit on stock (why would you go to that crap), you can lock bootloader back. But only re-lock with **stock** firmware flashed — re-locking on a custom ROM isn't bad, BUT if ROM corrupt's or becomes unusable - YOU'LL BRICK YOUR PHONE WITHOUT GOING BACK. 
+If you changed your mind and want to sit on stock (why would you go to that crap), you can lock bootloader back. But only re-lock with **stock** firmware flashed — re-locking on a custom ROM is DANGEROUS - if ROM corrupts or becomes unusable - YOU'LL BRICK YOUR PHONE WITHOUT GOING BACK. 
 
 ```bash
 fastboot flashing lock
