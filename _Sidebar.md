@@ -1,4 +1,4 @@
-### LieppOS
+## LieppOS
 - [Home](Home)
 - [Feature list](Feature-list)
 - [Unlocking the bootloader](Unlocking-the-bootloader)
@@ -7,5 +7,5 @@
 - [Rooting](Rooting)
 - [Aftermath](Aftermath)
 
-### For future projekcts
+## For future projects
 - [Hardware](Hardware)
