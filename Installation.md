@@ -15,7 +15,7 @@ Now that you have unlocked bootloader. Reboot to fastbootd:
 adb reboot fastboot
 fastboot devices
 ```
-Serial and fastboot must appear. For future uses, always flash via **fastboot**, not bootloader.
+Serial and fastboot must appear. For future uses, always flash via **fastbootd**, not bootloader.
 
 ## Step 2 — Flash Lieppos system image
 
