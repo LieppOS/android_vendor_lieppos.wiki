@@ -2,15 +2,15 @@
 
 First download [image file](https://github.com/LieppOS/android_vendor_lieppos/releases).
 
-There are 3 variants:                                                                                                                                                            
-     - Vanilla: clean build without Google and it's garbage.                                                                             
-     - Semi: microG + F-Droid + F-Droid Privileged Extension.                                                                            
-     - GApps: Google Apps through MindTheGapps. 
+There are 3 variants:
+- **Vanilla:** clean build without Google, and it's garbage.
+- **Semi:** microG + F-Droid + F-Droid Privileged Extension.
+- **GApps:** Google Apps through MindTheGapps.
 
 Unzip the file using your system's archive manager.
 
 ## Step 1 — Boot into fastboot
-Now that you have unlocked bootloader. Reboot to fastboot:
+Now that you have unlocked bootloader. Reboot to fastbootd:
 ```bash
 adb reboot fastboot
 fastboot devices
