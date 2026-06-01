@@ -27,7 +27,7 @@ Download the latest **KernelSU-Next** manager APK from
 The GSI runs on the stock kernel, because Ulefone is violating GPL agreement btw, but that's for another day. To patch init_boot.img two wariants:
 
 **A — From stock firmware:** extract `init_boot.img` from the official
-Ulefone firmware package for your exact build. You can receive it by requesting from Ulefone. 
+Ulefone firmware package for your exact build. You can receive it by requesting from Ulefone via email. Just ask them for Stock OS.
 
 **B — Download mine for for Armor 29 Thermal Pro only from [releases](https://github.com/LieppOS/android_vendor_lieppos/releases/tag/Files)**. Check Step #0. If all okay, you can ignore next warning.
 
