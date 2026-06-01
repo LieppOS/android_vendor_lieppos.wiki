@@ -29,7 +29,7 @@ Ulefone firmware package for your exact build. You can receive it by requesting 
 
 ## **BE SURE TO HAVE YOUR STOCK init_boot.img. If you flash wrong one, it won't boot, but you can request from Ulefone to download that image, reflash stock and then can continue with step #3. ** 
 
-## Step 3 — Patch boot.img
+## Step 3 — Patch init_boot.img
 
 1. Copy `init_boot.img` to the phone.
 2. In KernelSU-Next manager → **Install** → **Select a file to patch**.
@@ -40,7 +40,7 @@ Ulefone firmware package for your exact build. You can receive it by requesting 
 
 ```bash
 adb reboot bootloader
-fastboot flash boot kernelsu_next_patched_boot.img
+fastboot flash init_boot kernelsu_next_patched_boot.img
 fastboot reboot
 ```
 
