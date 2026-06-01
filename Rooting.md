@@ -25,7 +25,7 @@ The GSI runs on the stock kernel, because Ulefone is violating GPL agreement btw
 **A — From stock firmware:** extract `init_boot.img` from the official
 Ulefone firmware package for your exact build. You can receive it by requesting from Ulefone. 
 
-**B — Download mine for for Armor 29 T. Pro only from [releases](https://github.com/LieppOS/android_vendor_lieppos/releases/tag/Files)**. Check Step #0. 
+**B — Download mine for for Armor 29 T. Pro only from [releases](https://github.com/LieppOS/android_vendor_lieppos/releases/tag/Files)**. Check Step #0. If all okay, you can ignore next warning.
 
 ## **BE SURE TO HAVE YOUR STOCK init_boot.img. If you flash wrong one, it won't boot, but you can request from Ulefone to download that image, reflash stock and then can continue with step #3. ** 
 
