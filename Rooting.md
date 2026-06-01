@@ -2,13 +2,15 @@
 ## Step 0
 
 ```bash
-adb shell uname -r
+adb shell getprop ro.build.fingerprint
+adb shell getprop ro.build.id
 ```
 
 If you get the same as mine:
 
 ```bash
-6.1.115-android14-11-g6b18f0b574ab-ab12901745
+Ulefone/GQ5012BF1_EEA/GQ5012BF1:15/AP3A.240905.015.A2/1760545450:user/release-keys
+BP4A.251205.006
 ```
 
 Then use Step #2 B. 
