@@ -2,6 +2,7 @@
 ## Step 0
 
 ```bash
+adb shell uname -r
 adb shell getprop ro.build.fingerprint
 adb shell getprop ro.build.id
 ```
@@ -9,6 +10,7 @@ adb shell getprop ro.build.id
 If you get the same as mine:
 
 ```bash
+6.1.115-android14-11-g6b18f0b574ab-ab12901745
 Ulefone/GQ5012BF1_EEA/GQ5012BF1:15/AP3A.240905.015.A2/1760545450:user/release-keys
 BP4A.251205.006
 ```
@@ -27,7 +29,7 @@ The GSI runs on the stock kernel, because Ulefone is violating GPL agreement btw
 **A — From stock firmware:** extract `init_boot.img` from the official
 Ulefone firmware package for your exact build. You can receive it by requesting from Ulefone. 
 
-**B — Download mine for for Armor 29 T. Pro only from [releases](https://github.com/LieppOS/android_vendor_lieppos/releases/tag/Files)**. Check Step #0. If all okay, you can ignore next warning.
+**B — Download mine for for Armor 29 Thermal Pro only from [releases](https://github.com/LieppOS/android_vendor_lieppos/releases/tag/Files)**. Check Step #0. If all okay, you can ignore next warning.
 
 ## **BE SURE TO HAVE YOUR STOCK init_boot.img. If you flash wrong one, it won't boot, but you can request from Ulefone to download that image, reflash stock and then can continue with step #3. ** 
 
