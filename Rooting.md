@@ -1,18 +1,31 @@
 # Rooting LieppOS — KernelSU-Next
+## Step 0
+
+```bash
+adb shell uname -r
+```
+
+If you get the same as mine:
+
+```bash
+6.1.115-android14-11-g6b18f0b574ab-ab12901745
+```
+
+Then use Step #2 B. 
 
 ## Step 1 — Install the manager app
 
 Download the latest **KernelSU-Next** manager APK from
 [releases](https://github.com/KernelSU-Next/KernelSU-Next/releases) and install it.
 
-## Step 2 — Get your stock **init_boot.img**
+## Step 2 — Get your stock **init_boot.img** 
 
 The GSI runs on the stock kernel, because Ulefone is violating GPL agreement btw, but that's for another day. To patch init_boot.img two wariants:
 
 **A — From stock firmware:** extract `init_boot.img` from the official
-Ulefone firmware package for your exact build.
+Ulefone firmware package for your exact build. You can receive it by requesting from Ulefone. 
 
-**B — Download mine from [releases](https://github.com/LieppOS/android_vendor_lieppos/releases/tag/Files) :**
+**B — Download mine for for Armor 29 T. Pro only from [releases](https://github.com/LieppOS/android_vendor_lieppos/releases/tag/Files)**. Check Step #0. 
 
 ## Step 3 — Patch boot.img
 
