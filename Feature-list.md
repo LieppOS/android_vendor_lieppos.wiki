@@ -1,7 +1,5 @@
 # Feature List
 
-LieppOS - custom **Android 16** ROM for the Ulefone Armor 29 Thermal built as a Treble GSI on LineageOS 23.2 QPR2 
-
 ## Hardware support
 
 - ThermoVue app (`M170infisens`) integration. 
@@ -95,9 +93,19 @@ Dedicated LieppOS Settings includes :
 ## Keymapper
 
 Use [KeyMapper](https://github.com/keymapperorg/KeyMapper) - bind buttons to toggle flashlights via these shell scrips (they are included in the build):
-'''
-asd
-'''
+
+Toggle red light:
+```bash
+/system/bin/toggle_redled.sh
+```
+Toggle blue light:
+```bash
+/system/bin/toggle_blueled.sh
+```
+Toggle super-flashlight:
+```bash
+/system/bin/toggle_camplight.sh
+```
 
  
 
