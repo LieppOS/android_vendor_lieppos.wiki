@@ -103,4 +103,4 @@ asd
 
 
 ---
-**Next:** [Hardware](Hardware) · **Back:** [Home](Home)
+**Next:** [Unlocking the bootloader](Unlocking-the-bootloader) · **Back:** [Home](Home)
