@@ -27,6 +27,8 @@ Ulefone firmware package for your exact build. You can receive it by requesting 
 
 **B — Download mine for for Armor 29 T. Pro only from [releases](https://github.com/LieppOS/android_vendor_lieppos/releases/tag/Files)**. Check Step #0. 
 
+## **BE SURE TO HAVE YOUR STOCK init_boot.img. If you flash wrong one, it won't boot, but you can request from Ulefone to download that image, reflash stock and then can continue with step #3. ** 
+
 ## Step 3 — Patch boot.img
 
 1. Copy `init_boot.img` to the phone.
