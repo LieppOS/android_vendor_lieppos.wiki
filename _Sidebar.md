@@ -8,4 +8,4 @@
 - [Aftermath](Aftermath)
 
 ## Hardware findings
-- [Armor 29 Thermal Pro](Armor 29 Thermal Pro hardware)
+- [Armor 29 Thermal Pro](Armor-29-Thermal-Pro-hardware)
