@@ -1,4 +1,4 @@
-# Finding's about 'Armor 29 Thermal' Pro hardware.
+# Findings about 'Armor 29 Thermal' Pro hardware.
 
 ## LED Controls
 
