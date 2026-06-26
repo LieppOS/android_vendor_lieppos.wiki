@@ -7,5 +7,5 @@
 - [Rooting](Rooting)
 - [Aftermath](Aftermath)
 
-## For future projects
-- [Hardware](Hardware)
+## Hardware findings
+- [Armor 29 Thermal Pro](Armor 29 Thermal Pro hardware)
